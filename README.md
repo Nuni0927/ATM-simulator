@@ -39,7 +39,7 @@ This program simulates an ATM machine where a user can:
 
 1. Clone or download this repository
 ```
-git clone https://github.com/Nuni0927/afribak-atm.git
+git clone https://github.com/Knetsec/afribak-atm.git
 ```
 
 2. Open the project in your IDE
